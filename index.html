@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tagta | Thoughtful Greeting Cards</title>
+    <style>
+        :root {
+            --primary: #5b7065; /* Sage Green */
+            --secondary: #f9f7f2; /* Cream background */
+            --text: #333;
+            --accent: #d4a373; /* Warm Tan */
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background: var(--white);
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--secondary);
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+            margin: 10px;
+        }
+
+        .btn-primary { background: var(--primary); color: white; }
+        .btn-secondary { border: 1px solid var(--primary); color: var(--primary); }
+
+        /* Product Grid */
+        .section-padding { padding: 60px 10%; }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            border: 1px solid #eee;
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-weight: bold;
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+
+        /* Newsletter */
+        .newsletter {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 50px 10%;
+        }
+
+        .newsletter input {
+            padding: 10px;
+            width: 250px;
+            border-radius: 4px;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background: #f4f4f4;
+            padding: 40px 10%;
+            font-size: 0.9rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+        }
+
+        h3 { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="logo.png" alt="Tagta Logo">
+        </div>
+        <div class="nav-links">
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#policies">Policies</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Tagta – Thoughtful Cards for Every Moment</h1>
+        <p>Celebrate birthdays, holidays, achievements, and everyday moments with greeting cards designed to feel personal, warm, and meaningful.</p>
+        <div class="actions">
+            <a href="#shop" class="btn btn-primary">Shop All Cards</a>
+            <a href="#" class="btn btn-secondary">Explore New Arrivals</a>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <h2 style="text-align: center;">Shop by Category</h2>
+        <div class="grid" style="text-align: center; font-weight: bold;">
+            <div>Birthdays</div>
+            <div>Congratulations</div>
+            <div>Self-Care</div>
+            <div>Thank-You</div>
+            <div>Holidays</div>
+            <div>Sympathy</div>
+        </div>
+    </section>
+
+    <section id="shop" class="section-padding" style="background: #fff;">
+        <h2 style="text-align: center;">Customer Favorites</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="card1.png" alt="Another Year, Still Amazing">
+                <h3>Another Year, Still Amazing</h3>
+                <p>Birthday Card</p>
+                <p class="price">$4.50</p>
+                <button class="btn btn-primary">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="card2.png" alt="You Did It!">
+                <h3>You Did It!</h3>
+                <p>Congratulations Card</p>
+                <p class="price">$4.50</p>
+                <button class="btn btn-primary">Add to Cart</button>
+            </div>
+            <div class="card">
+                <img src="card3.png" alt="You Are Enough">
+                <h3>You Are Enough</h3>
+                <p>Motivation & Self-Care</p>
+                <p class="price">$4.50</p>
+                <button class="btn btn-primary">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding" style="background: var(--secondary);">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h2>About Tagta</h2>
+            <p>Tagta was created with the belief that small, thoughtful gestures can create meaningful connections. In a fast‑paced digital world, we bring back the warmth of a carefully chosen card.</p>
+            <p><strong>Our Values:</strong> Authenticity, Creativity, and Positivity.</p>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <h2>Stay Inspired</h2>
+        <p>New card launches and exclusive offers delivered to your inbox.</p>
+        <input type="email" placeholder="Your email address">
+        <button class="btn btn-secondary" style="background: white;">Subscribe</button>
+    </section>
+
+    <footer id="policies">
+        <div class="footer-grid">
+            <div>
+                <h3>Shipping</h3>
+                <p>Printed on demand: 3–5 business days.<br>Standard shipping: 5–10 business days.<br>Digital downloads: Instant.</p>
+            </div>
+            <div>
+                <h3>Returns</h3>
+                <p>14-day returns for damaged items.<br>Digital downloads are non-refundable.</p>
+            </div>
+            <div>
+                <h3>FAQs</h3>
+                <p><strong>Envelopes?</strong> Yes, included.<br><strong>International?</strong> Digital only (Worldwide), Physical (U.S. Only).</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 40px; border-top: 1px solid #ddd; padding-top: 20px;">
+            &copy; 2026 Tagta Greeting Cards. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
